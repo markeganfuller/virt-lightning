@@ -758,5 +758,11 @@
       ]
     },
     "yaml_url": ""
+  },
+  {
+    "name": "archlinux",
+    "qcow2_url": "https://fastly.mirror.pkgbuild.com/images/latest/Arch-Linux-x86_64-cloudimg.qcow2",
+    "meta": {},
+    "yaml_url": ""
   }
 ]

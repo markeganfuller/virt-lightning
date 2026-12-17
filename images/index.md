@@ -7,6 +7,7 @@
 - alpine-3.24
 - amazon2-20210126.0
 - amazon2-20230320.0
+- archlinux
 - centos-6
 - centos-7
 - centos-8
